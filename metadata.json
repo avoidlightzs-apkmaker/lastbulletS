@@ -1,0 +1,6 @@
+{
+  "name": "Last Shell",
+  "description": "3D landscape survival shooter starring Mehmet armed with a MAG-7 against the Tarik zombie horde, featuring stealth cloaking, scavenging, base building, weapon upgrades, and cinematic story chapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

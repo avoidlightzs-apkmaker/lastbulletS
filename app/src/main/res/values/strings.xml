@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Last Shell</string>
+    <string name="game_subtitle">MEHMET vs. THE TARIK HORDE</string>
+    <string name="btn_continue_campaign">CONTINUE JOURNEY</string>
+    <string name="btn_new_campaign">NEW CAMPAIGN</string>
+    <string name="btn_endless_mode">ENDLESS SIEGE</string>
+    <string name="btn_armory_base">SAFEHOUSE &amp; GUNSMITH</string>
+    <string name="btn_controls_audio">TACTICAL SETTINGS</string>
+    <string name="btn_skip_cutscene">SKIP</string>
+    <string name="btn_next_line">CONTINUE</string>
+    <string name="btn_fire">FIRE</string>
+    <string name="btn_ads">ADS</string>
+    <string name="btn_reload">RELOAD</string>
+    <string name="btn_cloak">CLOAK 10s</string>
+    <string name="btn_heal">MEDKIT</string>
+    <string name="btn_scavenge">SCAVENGE</string>
+    <string name="btn_workbench">SAFEHOUSE</string>
+    <string name="label_invisible">INVISIBLE — UNDETECTABLE</string>
+    <string name="label_wave_cleared">SECTOR CLEARED</string>
+    <string name="label_you_died">MEHMET FELL</string>
+    <string name="btn_retry_chapter">RETRY CHAPTER</string>
+    <string name="btn_next_chapter">NEXT CHAPTER</string>
+    <string name="btn_return_menu">MAIN MENU</string>
+</resources>

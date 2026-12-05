@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer tactical crosshair ring inside 66dp safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="3.2"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z" />
+    <!-- Crosshair ticks -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M52,18h4v10h-4z M52,80h4v10h-4z M18,52h10v4h-10z M80,52h10v4h-10z" />
+    <!-- Mehmet's iconic round glasses silhouette -->
+    <path
+        android:fillColor="#111318"
+        android:strokeColor="#F3EFE6"
+        android:strokeWidth="3.2"
+        android:pathData="M41,42 A8.5,8.5 0 1,1 40.99,42 Z" />
+    <path
+        android:fillColor="#111318"
+        android:strokeColor="#F3EFE6"
+        android:strokeWidth="3.2"
+        android:pathData="M67,42 A8.5,8.5 0 1,1 66.99,42 Z" />
+    <!-- Glasses bridge -->
+    <path
+        android:fillColor="#F3EFE6"
+        android:pathData="M49,49h10v3h-10z" />
+    <!-- Angry brow slash -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M32,37l16,4l-1,3l-16,-4z M76,37l-16,4l1,3l16,-4z" />
+    <!-- MAG-7 12-gauge shotgun shell below -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M48,62h12v14h-12z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M47,75h14v5h-14z" />
+</vector>
